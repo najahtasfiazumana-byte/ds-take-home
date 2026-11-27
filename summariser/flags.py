@@ -318,9 +318,41 @@ def rating(flags: list[Flag]) -> str:
     return "green"
 
 
-def flags_text(flags: list[Flag]) -> str:
+# Plain-English meaning of each flag, written once by a person (not the AI), so the explanation is always the same
+# and always correct. Added in v3 after I found that terms like "winding up" don't tell a non-expert how serious they are.
+MEANING = {
+    "status_not_active": "the company is being closed down, so it may not be able to deliver or finish a contract",
+    "winding_up_petition_pending": "a creditor has asked the court to close the company because it was not paid",
+    "winding_up_judgment": "a court has ruled on a request to close the company over unpaid debts",
+    "past_winding_up_petitions": "creditors have tried to close the company before, a sign of payment problems",
+    "negative_equity": "the company owes more than everything it owns",
+    "no_financials": "there are no accounts, so its finances cannot be checked at all",
+    "repeated_losses": "it keeps losing money, which uses up its reserves",
+    "latest_loss": "it lost money in its most recent year",
+    "past_losses": "it lost money recently, so check that the recovery is lasting",
+    "high_leverage": "it relies heavily on debt, which makes it fragile if business slows",
+    "negative_cash_flow": "more cash went out of the business than came in",
+    "low_liquidity": "it may struggle to pay bills due within a year",
+    "weak_interest_cover": "its profit barely covers the interest on its loans",
+    "revenue_decline": "its sales are shrinking",
+    "stale_accounts": "the newest accounts are old, so the numbers may no longer be true",
+    "missing_years": "a year of accounts is missing, so the picture is incomplete",
+    "recent_name_change": "a recent new name can hide a company's history, so check the old name too",
+    "pending_cases_against": "others are suing the company and the cases are still open",
+    "judgments_against": "courts have already ruled against the company",
+}
+
+
+def meaning(code: str) -> str:
+    if code.startswith("audit_"):
+        return "the auditor had doubts about the accounts, so the numbers are less reliable"
+    return MEANING.get(code, "")
+
+
+def flags_text(flags: list[Flag], explain: bool = False) -> str:
     order = {"high": 0, "medium": 1, "note": 2}
-    lines = [
-        f"- [{fl.severity.upper()}] {fl.text} (source: {fl.source})" for fl in sorted(flags, key=lambda x: order[x.severity])
-    ]
+    lines = []
+    for fl in sorted(flags, key=lambda x: order[x.severity]):
+        why = f" MEANING: {meaning(fl.code)}." if explain and fl.severity != "note" and meaning(fl.code) else ""
+        lines.append(f"- [{fl.severity.upper()}] {fl.text} (source: {fl.source}).{why}")
     return "\n".join(lines) if lines else "- none"

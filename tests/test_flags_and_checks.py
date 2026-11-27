@@ -118,3 +118,12 @@ def test_loss_of_customers_is_not_a_claimed_loss():
     assert check(ok, COMPANIES["SYN-000476"])["invented"] == []
     bad = "🟡 Amber\nThe company made a net loss in FY2024."
     assert "claims losses" in check(bad, COMPANIES["SYN-000476"])["invented"]
+
+
+def test_every_red_flag_has_a_plain_english_meaning():
+    from summariser.flags import meaning
+
+    for c in COMPANIES.values():
+        for f in find_flags(build_facts(c)):
+            if f.severity != "note":
+                assert meaning(f.code), f"no meaning for {f.code}"
