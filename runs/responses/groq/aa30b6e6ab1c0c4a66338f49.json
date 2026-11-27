@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-000286",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:30:11",
+ "seconds": 0.92,
+ "usage": {
+  "prompt_tokens": 875,
+  "completion_tokens": 168,
+  "total_tokens": 1043
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🔴 High risk**\n\nFACTS:\nCompany: Cahaya Seri Catering Sdn. Bhd. (SYN-000286)\nIndustry: Food & Beverage, Sabah. Business: Wholesale distribution of frozen food to restaurants\nStatus: Active. Incorporated 2017-11-20 (8 years old).\nPeople: 3 directors; 2 shareholders; directors hold 100% of shares.\nFinancial years on record: FY2022, FY2024 (missing: FY2023). Latest year ended 2024-12-31, 12 months before the record date.\nRevenue: FY2022 RM 4.2m, FY2024 RM 4.4m\nRevenue change, FY2022 to FY2024: 5.1%\nProfit after tax: FY2022 RM 173k, FY2024 RM 179k\nNet margin (latest): 4.0%\nTotal equity (latest): RM 1.9m\nLiabilities to equity (latest): 1.45x\nCurrent ratio (latest): 1.90\nInterest coverage (latest): 3.01x\nOperating cash flow (latest): RM 220k\nBorrowings (latest): RM 2.1m; cash (latest): RM 305k\nAudit: FY2022 Audit Firm 8, Unqualified; FY2024 Audit Firm 8, Unqualified\nCourt cases AGAINST the company (defendant): 6; 1 pending, RM 111k claimed; 1 judgments entered against it, RM 98k claimed. Types: Debt recovery x1, Construction dispute x1, Employment claim x1, Winding-up petition x1, Tenancy dispute x2\nWinding-up petition against the company: filed 2022-09-15, Pending, RM 356k\n\nRED FLAGS AND NOTES:\n- [HIGH] Pending winding-up petition against the company (filed 2022-09-15, RM 356k) (source: Litigation)\n- [MEDIUM] No accounts for FY2023 (source: Financials)\n- [MEDIUM] 1 pending case(s) against the company, RM 111k claimed (source: Litigation)\n- [MEDIUM] 1 court judgment(s) entered against the company, RM 98k claimed (source: Litigation)"
+  }
+ ],
+ "text": "**🔴 High risk**\n\n**Red flags**\n- Pending winding‑up petition against the company (filed 2022‑09‑15, RM 356k) – HIGH\n- No accounts for FY2023 – MEDIUM\n- 1 pending case against the company, RM 111k claimed – MEDIUM\n- 1 court judgment entered against the company, RM 98k claimed – MEDIUM\n\n**Business:** Wholesale distributor of frozen food to restaurants in Sabah; incorporated 2017, revenue RM 4.4 m in FY2024 (up 5.1% from FY2022).  \n**Ownership:** 2 shareholders, 3 directors who hold 100% of shares.  \n**Also note:** None."
+}

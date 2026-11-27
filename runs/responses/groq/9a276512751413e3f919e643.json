@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-000546",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:32:14",
+ "seconds": 1.18,
+ "usage": {
+  "prompt_tokens": 802,
+  "completion_tokens": 217,
+  "total_tokens": 1019
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🟡 Check first**\n\nFACTS:\nCompany: Gemilang Mega Systems Sdn. Bhd. (SYN-000546)\nIndustry: Technology, Pulau Pinang. Business: Software development for small business accounting\nStatus: Active. Incorporated 1994-12-14 (31 years old).\nPeople: 2 directors; 2 shareholders; directors hold 100% of shares.\nFinancial years on record: FY2022, FY2023, FY2024. Latest year ended 2024-03-31, 21 months before the record date.\nRevenue: FY2022 RM 205.1m, FY2023 RM 221.8m, FY2024 RM 266.0m\nRevenue change, FY2022 to FY2024: 29.7%\nRevenue change in the latest year: 19.9%\nProfit after tax: FY2022 -RM 27.1m, FY2023 -RM 7.4m, FY2024 RM 16.8m\nNet margin (latest): 6.3%\nTotal equity (latest): RM 116.7m\nLiabilities to equity (latest): 1.20x\nCurrent ratio (latest): 1.35\nInterest coverage (latest): 8.59x\nOperating cash flow (latest): RM 24.0m\nBorrowings (latest): RM 53.0m; cash (latest): RM 12.6m\nAudit: FY2022 Audit Firm 5, Unqualified; FY2023 Audit Firm 5, Unqualified; FY2024 Audit Firm 5, Unqualified\nCourt cases: none on record.\n\nRED FLAGS AND NOTES:\n- [MEDIUM] Back in profit in FY2024, after losses in FY2022, FY2023 (source: Financials)\n- [MEDIUM] Latest accounts are 21 months old (FY ended 2024-03-31) (source: Financials)"
+  }
+ ],
+ "text": "**🟡 Check first**\n\n**Red flags**\n- MEDIUM: Latest accounts are 21 months old (FY ended 2024-03-31)\n- MEDIUM: Back in profit in FY2024 after losses in FY2022 and FY2023\n\n**Business:** Software development for small‑business accounting in Pulau Pinang; incorporated 1994, 31 years old; revenue grew from RM 205.1 m (2022) to RM 266.0 m (2024), up 29.7% with a 19.9% increase in the latest year.  \n**Ownership:** 2 directors who also hold 100 % of the shares (2 shareholders).  \n**Also note:** None."
+}

@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v1:SYN-000333",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:05:12",
+ "seconds": 1.87,
+ "usage": {
+  "prompt_tokens": 387,
+  "completion_tokens": 644,
+  "total_tokens": 1031
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You summarise company records for a team that vets companies before picking them as suppliers or project partners.\nWrite a short summary in Markdown that helps them decide whether the company is worth a closer look.\nStart with one line giving an overall rating: 🔴 Red, 🟡 Amber or 🟢 Green."
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\n{\"registrationNumber\":\"SYN-000333\",\"profile\":{\"companyName\":\"Gemilang Harmoni Enterprise Sdn. Bhd.\",\"status\":\"Active\",\"companyType\":\"Private limited company\",\"incorporationDate\":\"1997-10-21\",\"industry\":\"Retail\",\"state\":\"Sarawak\",\"natureOfBusiness\":\"Retail of textiles and baju kurung\",\"shareCapital\":5000000,\"formerNames\":[{\"name\":\"Unity Industries Sdn. Bhd.\",\"changedOn\":\"2025-09-03\"}]},\"relationships\":{\"directors\":[{\"name\":\"Director 1\",\"designation\":\"Managing Director\",\"appointedOn\":\"2014-04-06\"},{\"name\":\"Director 2\",\"designation\":\"Director\",\"appointedOn\":\"2023-01-28\"},{\"name\":\"Director 3\",\"designation\":\"Director\",\"appointedOn\":\"2010-08-09\"}],\"shareholders\":[{\"type\":\"individual\",\"name\":\"Director 1\",\"percentage\":25.02},{\"type\":\"individual\",\"name\":\"Director 2\",\"percentage\":45.57},{\"type\":\"individual\",\"name\":\"Director 3\",\"percentage\":29.41}]},\"financials\":{\"years\":[]},\"litigation\":{\"cases\":[]}}"
+  }
+ ],
+ "text": "**Overall Rating: 🟡 Amber**\n\n### Quick Facts\n| Item | Details |\n|------|---------|\n| **Company Name** | Gemilang Harmoni Enterprise Sdn. Bhd. |\n| **Registration No.** | SYN-000333 |\n| **Incorporation Date** | 21 Oct 1997 |\n| **Status** | Active |\n| **Company Type** | Private limited |\n| **Industry / Business** | Retail – textiles & *baju kurung* (traditional Malay attire) |\n| **Location** | Sarawak, Malaysia |\n| **Share Capital** | RM 5,000,000 |\n| **Former Name** | Unity Industries Sdn. Bhd. (changed 3 Sep 2025) |\n\n### Governance & Ownership\n- **Directors** (3): Managing Director + 2 Directors, all appointed between 2010‑2023.  \n- **Shareholder Structure** – 100 % owned by the three directors:  \n  - Director 1 – 25.02 %  \n  - Director 2 – 45.57 % (largest stake)  \n  - Director 3 – 29.41 %  \n- **Implication**: High related‑party concentration; decisions may be heavily influenced by a small group of insiders.\n\n### Financials & Litigation\n- **Financial statements**: No data submitted for any year (empty `years` array).  \n- **Litigation**: No recorded court cases.\n\n### Risk & Opportunity Highlights\n| Area | Observation | Impact |\n|------|-------------|--------|\n| **Financial Transparency** | No financial filings available → difficulty assessing profitability, cash flow, solvency. | High risk |\n| **Ownership Concentration** | Directors collectively own 100 % of equity. | Medium‑high risk (potential for governance issues) |\n| **Operational History** | Operating for > 28 years in a niche retail segment; recent name change may indicate restructuring or re‑branding. | Positive (experience) |\n| **Legal Standing** | No litigation on record. | Low risk |\n| **Geographic Focus** | Based in Sarawak – may affect logistics, supply chain reach. | Neutral |\n\n### Recommendation\n- **Proceed with Caution**: The lack of financial data and the tightly held ownership structure warrant deeper due diligence before any partnership or supply agreement.\n- **Next Steps**:\n  1. Request audited financial statements for the past 3‑5 years.  \n  2. Obtain credit reports and bank references.  \n  3. Clarify the rationale behind the recent name change and any associated corporate restructuring.  \n  4. Assess the directors’ track record in other ventures to gauge governance quality.\n\n**Verdict:** The company shows operational longevity but insufficient transparency and high related‑party risk, placing it in the **Amber** zone—worth a closer look, but only after the above checks are satisfied."
+}

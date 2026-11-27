@@ -1,0 +1,35 @@
+{
+ "version": "v2",
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "companies": 3,
+ "new_calls": 3,
+ "total_tokens": 3027,
+ "seconds": 6.1,
+ "per_company": [
+  {
+   "registrationNumber": "SYN-000029",
+   "prompt_tokens": 768,
+   "completion_tokens": 189,
+   "total_tokens": 957,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000067",
+   "prompt_tokens": 858,
+   "completion_tokens": 191,
+   "total_tokens": 1049,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000148",
+   "prompt_tokens": 834,
+   "completion_tokens": 187,
+   "total_tokens": 1021,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  }
+ ]
+}

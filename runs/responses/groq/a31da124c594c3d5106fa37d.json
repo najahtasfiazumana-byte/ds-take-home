@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-001529",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:36:22",
+ "seconds": 0.92,
+ "usage": {
+  "prompt_tokens": 788,
+  "completion_tokens": 205,
+  "total_tokens": 993
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🟡 Check first**\n\nFACTS:\nCompany: Jaya Unity Precision Sdn. Bhd. (SYN-001529)\nIndustry: Manufacturing, Sarawak. Business: Precision machining of metal parts for electronics\nStatus: Active. Incorporated 1988-03-23 (37 years old).\nPeople: 5 directors; 3 shareholders; directors hold 100% of shares.\nFinancial years on record: FY2022, FY2023, FY2024. Latest year ended 2024-09-30, 15 months before the record date.\nRevenue: FY2022 RM 11.9m, FY2023 RM 13.4m, FY2024 RM 16.1m\nRevenue change, FY2022 to FY2024: 35.8%\nRevenue change in the latest year: 20.2%\nProfit after tax: FY2022 -RM 1.1m, FY2023 -RM 333k, FY2024 RM 745k\nNet margin (latest): 4.6%\nTotal equity (latest): RM 3.6m\nLiabilities to equity (latest): 2.10x\nCurrent ratio (latest): 1.34\nInterest coverage (latest): 7.70x\nOperating cash flow (latest): RM 1.9m\nBorrowings (latest): RM 2.7m; cash (latest): RM 1.3m\nAudit: FY2022 Audit Firm 1, Unqualified; FY2023 Audit Firm 1, Unqualified; FY2024 Audit Firm 1, Unqualified\nCourt cases: none on record.\n\nRED FLAGS AND NOTES:\n- [MEDIUM] Back in profit in FY2024, after losses in FY2022, FY2023 (source: Financials)\n- [MEDIUM] High liabilities: 2.10x equity (source: Financials)"
+  }
+ ],
+ "text": "**🟡 Check first**\n\n**Red flags**\n- High liabilities: 2.10x equity (MEDIUM)\n- Back in profit in FY2024 after losses in FY2022‑FY2023 (MEDIUM)\n\n**Business:** Precision machining of metal parts for electronics in Sarawak; incorporated 23 Mar 1988; revenue grew from RM 11.9 m (2022) to RM 16.1 m (2024), up 35.8% with a 20.2% rise in the latest year.  \n**Ownership:** 5 directors hold 100% of shares (3 shareholders).  \n**Also note:** None."
+}

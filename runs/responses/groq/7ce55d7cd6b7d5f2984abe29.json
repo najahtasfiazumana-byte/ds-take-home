@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v1:SYN-001203",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:15:52",
+ "seconds": 1.71,
+ "usage": {
+  "prompt_tokens": 430,
+  "completion_tokens": 595,
+  "total_tokens": 1025
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You summarise company records for a team that vets companies before picking them as suppliers or project partners.\nWrite a short summary in Markdown that helps them decide whether the company is worth a closer look.\nStart with one line giving an overall rating: 🔴 Red, 🟡 Amber or 🟢 Green."
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\n{\"registrationNumber\":\"SYN-001203\",\"profile\":{\"companyName\":\"Pacific Seri Freight Sdn. Bhd.\",\"status\":\"Active\",\"companyType\":\"Private limited company\",\"incorporationDate\":\"2007-06-08\",\"industry\":\"Logistics\",\"state\":\"Selangor\",\"natureOfBusiness\":\"Cold chain transport and storage of frozen goods\",\"shareCapital\":5000000,\"formerNames\":[]},\"relationships\":{\"directors\":[{\"name\":\"Director 1\",\"designation\":\"Managing Director\",\"appointedOn\":\"2010-12-12\"},{\"name\":\"Director 2\",\"designation\":\"Director\",\"appointedOn\":\"2018-06-21\"}],\"shareholders\":[{\"type\":\"company\",\"name\":\"Gemilang Holdings Sdn. Bhd.\",\"registrationNumber\":\"SYN-008766\",\"incorporatedIn\":\"Malaysia\",\"percentage\":70.0},{\"type\":\"individual\",\"name\":\"Director 2\",\"percentage\":19.45},{\"type\":\"individual\",\"name\":\"Director 1\",\"percentage\":10.55}]},\"financials\":{\"years\":[]},\"litigation\":{\"cases\":[{\"caseNumber\":\"CASE-2023-0273\",\"role\":\"plaintiff\",\"caseType\":\"Breach of contract\",\"court\":\"Magistrates' Court (Selangor)\",\"filedOn\":\"2023-09-24\",\"status\":\"Settled\",\"claimAmount\":22500.0}]}}"
+  }
+ ],
+ "text": "**Overall Rating:** 🟢 **Green** – No red flags; modest litigation history; stable ownership.\n\n---\n\n### Company Snapshot\n| Item | Details |\n|------|---------|\n| **Name** | Pacific Seri Freight Sdn. Bhd. |\n| **Registration No.** | SYN‑001203 |\n| **Status** | Active (Private limited) |\n| **Incorporated** | 8 Jun 2007 |\n| **Industry** | Logistics – Cold‑chain transport & storage of frozen goods |\n| **Location** | Selangor, Malaysia |\n| **Share Capital** | RM 5,000,000 |\n| **Former Names** | – |\n\n### Ownership & Control\n- **Major shareholder:** Gemilang Holdings Sdn. Bhd. (70 %) – corporate, Malaysian‑incorporated.  \n- **Individual shareholders:**  \n  - Director 2 – 19.45 %  \n  - Director 1 – 10.55 %  \n- **Directors:**  \n  - **Director 1** – Managing Director (appointed 12 Dec 2010)  \n  - **Director 2** – Director (appointed 21 Jun 2018)  \n\n*Ownership is concentrated, with a clear controlling parent (Gemilang Holdings). No recent changes in directors or shareholders.*\n\n### Financials\n- No financial statements submitted for the period covered (years array empty).  \n- **Implication:** You’ll need to request audited accounts or bank statements before proceeding.\n\n### Litigation\n| Case No. | Role | Type | Court | Filed | Status | Claim (RM) |\n|----------|------|------|-------|-------|--------|------------|\n| CASE‑2023‑0273 | Plaintiff | Breach of contract | Magistrates' Court (Selangor) | 24 Sep 2023 | **Settled** | 22,500 |\n\n- Single, low‑value contract dispute, resolved via settlement. No ongoing or high‑value litigation.\n\n### Risk Assessment\n| Area | Assessment |\n|------|------------|\n| **Legal** | Minor, resolved; no pending suits. |\n| **Governance** | Simple structure; directors have modest personal stakes, reducing conflict of interest. |\n| **Financial Transparency** | Lack of disclosed financials is a data gap – request recent audited statements. |\n| **Operational** | Specialized cold‑chain logistics – aligns with many supply‑chain needs; long‑standing (since 2007). |\n\n### Recommendation\n- **Proceed to next stage** – request detailed financials, credit reports, and client references.  \n- The company shows stable ownership, minimal legal exposure, and relevant industry capability, making it a **worthy candidate for closer evaluation**."
+}

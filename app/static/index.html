@@ -30,11 +30,14 @@
   .summary ol { list-style: decimal; padding-left: 20px; }
   .version { margin: 0 0 8px; font-size: 12px; color: #616e7c; text-transform: uppercase; letter-spacing: 0.04em; }
   .warn { color: #b44d12; }
+  .badge { display: inline-block; width: 1.4em; }
+  #counts { margin: 0 0 8px; font-size: 13px; color: #616e7c; }
 </style>
 </head>
 <body>
 <aside>
   <input id="filter" placeholder="Filter companies">
+  <p id="counts"></p>
   <ul id="companies"></ul>
 </aside>
 <main id="company"><p class="muted">Pick a company.</p></main>
@@ -77,6 +80,26 @@ function markdown(text) {
   }
   close();
   return html;
+}
+
+// The traffic light from the first line of a summary, for the badge in the company list.
+function ratingOf(text) {
+  const head = (String(text ?? "").split("\n").find((l) => l.trim()) || "").toLowerCase();
+  if (head.includes("🔴") || /\bred\b(?! flag)|high risk/.test(head)) return "🔴";
+  if (head.includes("🟡") || head.includes("🟠") || /\bamber\b|\byellow\b|check first/.test(head)) return "🟡";
+  if (head.includes("🟢") || /\bgreen\b|no major|low risk/.test(head)) return "🟢";
+  return text ? "⚪" : "";
+}
+
+async function renderBadges() {
+  const data = $("versionA").value ? await loadVersion($("versionA").value) : null;
+  const counts = {};
+  document.querySelectorAll("li.company").forEach((li) => {
+    const r = data ? ratingOf(data.summaries[li.dataset.reg]) : "";
+    li.querySelector(".badge").textContent = r;
+    if (r) counts[r] = (counts[r] || 0) + 1;
+  });
+  $("counts").textContent = ["🔴", "🟡", "🟢", "⚪"].filter((r) => counts[r]).map((r) => `${r} ${counts[r]}`).join("   ");
 }
 
 let current = null, tab = "overview";
@@ -144,13 +167,15 @@ async function selectCompany(reg) {
 
 async function init() {
   const list = await (await fetch("/api/companies")).json();
-  $("companies").innerHTML = list.map((c) => `<li class="company" data-reg="${esc(c.registrationNumber)}">${esc(c.companyName)}<small>${esc(c.registrationNumber)} · ${esc(c.industry)}</small></li>`).join("");
+  $("companies").innerHTML = list.map((c) => `<li class="company" data-reg="${esc(c.registrationNumber)}"><span class="badge"></span>${esc(c.companyName)}<small>${esc(c.registrationNumber)} · ${esc(c.industry)}</small></li>`).join("");
   $("companies").querySelectorAll("li").forEach((li) => li.onclick = () => selectCompany(li.dataset.reg));
   $("filter").oninput = (e) => $("companies").querySelectorAll("li").forEach((li) => li.hidden = !li.textContent.toLowerCase().includes(e.target.value.toLowerCase()));
   const vs = await (await fetch("/api/summaries")).json();
   $("versionA").innerHTML = vs.map((v) => `<option>${esc(v)}</option>`).join("") || `<option value="">none yet</option>`;
   $("versionB").innerHTML = `<option value="">nothing</option>` + vs.map((v) => `<option>${esc(v)}</option>`).join("");
-  $("versionA").onchange = $("versionB").onchange = renderSummaries;
+  $("versionA").onchange = () => { renderSummaries(); renderBadges(); };
+  $("versionB").onchange = renderSummaries;
+  renderBadges();
   if (list.length) selectCompany(list[0].registrationNumber);
 }
 init();

@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-001829",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:37:24",
+ "seconds": 0.82,
+ "usage": {
+  "prompt_tokens": 884,
+  "completion_tokens": 149,
+  "total_tokens": 1033
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🟡 Check first**\n\nFACTS:\nCompany: Murni Bestari Tech Sdn. Bhd. (SYN-001829)\nIndustry: Technology, Labuan. Business: Cloud hosting and managed IT services\nStatus: Active. Incorporated 2015-07-19 (10 years old).\nPeople: 2 directors; 2 shareholders; directors hold 100% of shares.\nFinancial years on record: FY2022, FY2023, FY2024. Latest year ended 2024-03-31, 21 months before the record date.\nRevenue: FY2022 RM 14.6m, FY2023 RM 15.0m, FY2024 RM 15.8m\nRevenue change, FY2022 to FY2024: 8.5%\nRevenue change in the latest year: 5.1%\nProfit after tax: FY2022 RM 1.2m, FY2023 RM 1.4m, FY2024 RM 1.5m\nNet margin (latest): 9.5%\nTotal equity (latest): RM 11.4m\nLiabilities to equity (latest): 0.32x\nCurrent ratio (latest): 3.53\nInterest coverage (latest): 20.60x\nOperating cash flow (latest): RM 2.4m\nBorrowings (latest): RM 1.8m; cash (latest): RM 1.6m\nAudit: FY2022 Audit Firm 6, Unqualified; FY2023 Audit Firm 6, Unqualified; FY2024 Audit Firm 6, Unqualified\nCourt cases AGAINST the company (defendant): 1; 1 pending, RM 127k claimed. Types: Tenancy dispute x1\nCourt cases BY the company (plaintiff): 1, 0 pending. Types: Breach of contract x1\n\nRED FLAGS AND NOTES:\n- [MEDIUM] Latest accounts are 21 months old (FY ended 2024-03-31) (source: Financials)\n- [MEDIUM] 1 pending case(s) against the company, RM 127k claimed (source: Litigation)\n- [NOTE] Company is the plaintiff in 1 case(s) (it is suing others, e.g. to recover debts). Not a risk by itself. (source: Litigation)"
+  }
+ ],
+ "text": "**🟡 Check first**\n\n**Red flags**\n- MEDIUM: Latest accounts are 21 months old (FY ended 2024-03-31)\n- MEDIUM: 1 pending case against the company, RM 127k claimed\n\n**Business:** Cloud hosting and managed IT services in Labuan, incorporated 2015, revenue grew to RM 15.8 m in FY2024 (up 5.1% YoY)  \n**Ownership:** 2 directors who own 100% of the shares, 2 shareholders total  \n**Also note:** The company is plaintiff in one breach‑of‑contract case (not a risk)."
+}

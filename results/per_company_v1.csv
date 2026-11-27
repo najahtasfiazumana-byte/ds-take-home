@@ -1,0 +1,51 @@
+registrationNumber,words,too_long,numbers,unverified_numbers,flags,flags_missed,high_flags,high_missed,invented,rating,rules_rating,plaintiff_only
+SYN-000029,326,True,43,,0,,0,,,amber,green,False
+SYN-000067,426,True,50,,4,,1,,,red,red,False
+SYN-000148,339,True,46,24; 1.0; 35; 55; 80,4,,1,,,red,red,False
+SYN-000165,437,True,43,24; 97 %; 62 %,2,stale_accounts,0,,,amber,amber,True
+SYN-000217,419,True,48,"24; 24,; RM 80; 2.5×; 24",3,,0,,,amber,amber,False
+SYN-000267,418,True,42,24; 24; 0.5; 0.85; RM 2.66 M,1,,0,,,amber,amber,True
+SYN-000282,383,True,39,RM 25 k; 24; 12 %,1,stale_accounts,0,,,green,amber,False
+SYN-000286,445,True,51,"96,600; RM 466,500",4,missing_years,1,,,amber,red,False
+SYN-000302,358,True,10,1; 2,1,,1,,,amber,red,False
+SYN-000333,294,True,16,2; 23; 5; 2; 4,2,,1,,,amber,red,False
+SYN-000381,452,True,47,20; 55; 4.5×; 55 %; 57 %,0,,0,,,amber,green,False
+SYN-000397,350,True,37,83 %,3,missing_years,0,,,green,amber,False
+SYN-000451,363,True,46,24; 24; 1.5 ×; 80,5,,2,,,red,red,False
+SYN-000476,449,True,50,24; 24; 88 %; 70 %,1,,0,,,amber,amber,False
+SYN-000510,342,True,43,24,1,,0,,,amber,amber,False
+SYN-000511,454,True,57,24; 74 %; 23; 90 %,2,,0,,,amber,amber,False
+SYN-000545,432,True,32,50 %; RM 3.2 M,6,audit_2022; stale_accounts,2,,,amber,red,False
+SYN-000546,463,True,55,24; 23,2,stale_accounts,0,,,amber,amber,False
+SYN-000640,484,True,54,"24; 24,; 21",1,,0,,,amber,amber,False
+SYN-000657,377,True,41,24; 95,2,,1,,,red,red,False
+SYN-000674,306,True,25,4.7 %; 56 %; 85 %,1,stale_accounts,0,,,green,amber,True
+SYN-000677,492,True,52,7.9 %,1,,0,,,amber,amber,True
+SYN-000783,467,True,60,24; 24; 23; 23; 24; 4,1,,0,,,amber,amber,True
+SYN-000785,377,True,50,,3,,1,,,red,red,False
+SYN-000802,349,True,25,17 %; 2.5; 70 %,2,,0,,,amber,amber,False
+SYN-000923,464,True,54,24; 1.5×,2,,0,,,amber,amber,False
+SYN-001070,428,True,48,"39 %; 24,; 15 %; 9 %",0,,0,,,green,green,False
+SYN-001085,388,True,44,80 %,0,,0,,,green,green,False
+SYN-001102,389,True,39,8.9 %; 0.51; 0.62; 36 %; 8.9 %,0,,0,,,green,green,False
+SYN-001158,341,True,31,RM 60 M,2,,0,,,amber,amber,False
+SYN-001199,459,True,45,13; 24; 73 %; 2.5 ×,3,stale_accounts,0,,,amber,amber,False
+SYN-001203,241,True,5,,1,,1,,,green,red,True
+SYN-001212,459,True,42,24; 24; 6.1 %,5,,2,,,amber,red,False
+SYN-001253,308,True,35,90 %,1,missing_years,0,,,green,amber,False
+SYN-001294,521,True,37,18; 36.4 %; 7.8 %; 33 %; 67 %; 1.5; 3,2,,0,,,amber,amber,False
+SYN-001298,262,True,16,20 %; 41.1 %,2,,0,,,amber,amber,False
+SYN-001355,361,True,36,24,1,,0,,,amber,amber,False
+SYN-001389,242,True,14,,4,,1,,,amber,red,False
+SYN-001455,477,True,73,20 %,0,,0,,,amber,green,False
+SYN-001457,409,True,34,24,1,,0,,,amber,amber,False
+SYN-001472,394,True,50,24; 24,1,,0,,,amber,amber,False
+SYN-001529,442,True,50,7.1 %; 35 %; 83 %,2,,0,,,amber,amber,False
+SYN-001560,408,True,35,31 %,2,,0,,,amber,amber,False
+SYN-001569,144,False,8,24,1,,0,,,amber,amber,False
+SYN-001618,368,True,38,24; 24; 70 %,4,stale_accounts,1,,,red,red,False
+SYN-001645,359,True,50,24; 95,0,,0,,,green,green,False
+SYN-001829,331,True,39,24; 35 %,2,stale_accounts,0,,,green,amber,False
+SYN-001894,477,True,57,,0,,0,,,amber,green,True
+SYN-001969,359,True,37,24; 24; 70,0,,0,,,green,green,False
+SYN-001970,413,True,48,21; 3.9 %; 1.5; 19 %; 1.5 ×; 22; 84,1,missing_years,0,,,green,amber,True

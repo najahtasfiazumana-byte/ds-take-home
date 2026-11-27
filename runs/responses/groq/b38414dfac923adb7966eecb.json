@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-000333",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:31:09",
+ "seconds": 0.66,
+ "usage": {
+  "prompt_tokens": 570,
+  "completion_tokens": 107,
+  "total_tokens": 677
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🔴 High risk**\n\nFACTS:\nCompany: Gemilang Harmoni Enterprise Sdn. Bhd. (SYN-000333)\nIndustry: Retail, Sarawak. Business: Retail of textiles and baju kurung\nStatus: Active. Incorporated 1997-10-21 (28 years old).\nFormer name: Unity Industries Sdn. Bhd. (changed 2025-09-03, 3 month(s) before the record date)\nPeople: 3 directors; 3 shareholders; directors hold 100% of shares.\nFinancials: NO financial statements on record.\nCourt cases: none on record.\n\nRED FLAGS AND NOTES:\n- [HIGH] No financial statements on record (source: Financials)\n- [MEDIUM] Changed its name 3 months before the record date (was Unity Industries Sdn. Bhd.) (source: Overview)"
+  }
+ ],
+ "text": "**🔴 High risk**\n\n**Red flags**\n- No financial statements on record\n- Changed its name 3 months before the record date\n\n**Business:** Retail of textiles and baju kurung in Sarawak, incorporated 1997, latest revenue not available\n**Ownership:** 3 directors who also hold 100% of the shares\n**Also note:** Formerly known as Unity Industries Sdn. Bhd. until September 2025"
+}

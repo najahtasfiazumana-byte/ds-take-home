@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-000476",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:31:13",
+ "seconds": 1.06,
+ "usage": {
+  "prompt_tokens": 820,
+  "completion_tokens": 179,
+  "total_tokens": 999
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🟡 Check first**\n\nFACTS:\nCompany: Kirana Everbright Packaging Sdn. Bhd. (SYN-000476)\nIndustry: Manufacturing, Sarawak. Business: Manufacture of plastic packaging for food products\nStatus: Active. Incorporated 2005-11-26 (20 years old).\nPeople: 4 directors; 1 shareholders; directors hold 0% of shares.\nParent/corporate shareholder: Sejahtera Holdings Sdn. Bhd. holds 100% (incorporated in Malaysia).\nFinancial years on record: FY2022, FY2023, FY2024. Latest year ended 2024-12-31, 12 months before the record date.\nRevenue: FY2022 RM 37.6m, FY2023 RM 30.3m, FY2024 RM 24.2m\nRevenue change, FY2022 to FY2024: -35.6%\nRevenue change in the latest year: -20.2%\nProfit after tax: FY2022 RM 2.2m, FY2023 RM 1.0m, FY2024 RM 269k\nNet margin (latest): 1.1%\nTotal equity (latest): RM 11.7m\nLiabilities to equity (latest): 0.60x\nCurrent ratio (latest): 2.46\nInterest coverage (latest): 2.76x\nOperating cash flow (latest): RM 1.4m\nBorrowings (latest): RM 3.6m; cash (latest): RM 2.1m\nAudit: FY2022 Audit Firm 8, Unqualified; FY2023 Audit Firm 8, Unqualified; FY2024 Audit Firm 8, Unqualified\nCourt cases: none on record.\n\nRED FLAGS AND NOTES:\n- [MEDIUM] Revenue down 35.6% from FY2022 to FY2024 (source: Financials)\n- [NOTE] 100% owned by Sejahtera Holdings Sdn. Bhd. (source: Directors & Shareholders)"
+  }
+ ],
+ "text": "**🟡 Check first**\n\n**Red flags**\n- Medium: Revenue down 35.6% from FY2022 to FY2024\n\n**Business:** Manufactures plastic packaging for food products in Sarawak; incorporated 2005; FY2024 revenue RM 24.2 m, down 20.2% YoY (overall -35.6% since FY2022)  \n**Ownership:** 100% owned by Sejahtera Holdings Sdn. Bhd.; 4 directors hold 0% of shares  \n**Also note:** 100% owned by Sejahtera Holdings Sdn. Bhd."
+}

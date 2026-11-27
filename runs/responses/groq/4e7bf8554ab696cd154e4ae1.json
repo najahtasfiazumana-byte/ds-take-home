@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-001298",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:35:19",
+ "seconds": 0.95,
+ "usage": {
+  "prompt_tokens": 792,
+  "completion_tokens": 216,
+  "total_tokens": 1008
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🟡 Check first**\n\nFACTS:\nCompany: Mutiara Delima Agro Sdn. Bhd. (SYN-001298)\nIndustry: Agriculture, Kuala Lumpur. Business: Oil palm plantation and fresh fruit bunch supply\nStatus: Active. Incorporated 2023-04-11 (2 years old).\nFormer name: Sejahtera Resources Sdn. Bhd. (changed 2023-11-27, 25 month(s) before the record date)\nPeople: 4 directors (1 appointed in the last 12 months); 3 shareholders; directors hold 100% of shares.\nFinancial years on record: FY2024. Latest year ended 2024-12-31, 12 months before the record date.\nRevenue: FY2024 RM 74.3m\nProfit after tax: FY2024 -RM 3.7m\nNet margin (latest): -4.9%\nTotal equity (latest): RM 66.1m\nLiabilities to equity (latest): 0.53x\nCurrent ratio (latest): 2.90\nInterest coverage (latest): -2.25x\nOperating cash flow (latest): -RM 1.6m\nBorrowings (latest): RM 20.5m; cash (latest): RM 10.6m\nAudit: FY2024 Audit Firm 6, Unqualified\nCourt cases: none on record.\n\nRED FLAGS AND NOTES:\n- [MEDIUM] Loss in FY2024 (-RM 3.7m) (source: Financials)\n- [MEDIUM] Negative operating cash flow in FY2024 (-RM 1.6m) (source: Financials)\n- [NOTE] Formerly Sejahtera Resources Sdn. Bhd. (changed 2023-11-27) (source: Overview)\n- [NOTE] Young company: incorporated 2023-04-11 (source: Overview)"
+  }
+ ],
+ "text": "**🟡 Check first**\n\n**Red flags**\n- Medium: Loss in FY2024 (-RM 3.7m)\n- Medium: Negative operating cash flow in FY2024 (-RM 1.6m)\n\n**Business:** Oil palm plantation and fresh fruit bunch supply in Kuala Lumpur; incorporated 2023‑04‑11; FY2024 revenue RM 74.3m, profit after tax –RM 3.7m (downturn).\n**Ownership:** 4 directors (1 appointed in the last 12 months) hold 100% of shares; 3 shareholders.\n**Also note:** Formerly Sejahtera Resources Sdn. Bhd. (name changed 2023‑11‑27); young company, only two years old."
+}

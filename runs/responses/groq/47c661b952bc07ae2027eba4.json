@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-000511",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:32:11",
+ "seconds": 0.81,
+ "usage": {
+  "prompt_tokens": 776,
+  "completion_tokens": 148,
+  "total_tokens": 924
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🟡 Check first**\n\nFACTS:\nCompany: Sinar Everbright Trading Sdn. Bhd. (SYN-000511)\nIndustry: Retail, Kuala Lumpur. Business: Online retail of baby products and toys\nStatus: Active. Incorporated 2007-12-29 (18 years old).\nPeople: 5 directors; 4 shareholders; directors hold 100% of shares.\nFinancial years on record: FY2022, FY2023, FY2024. Latest year ended 2024-12-31, 12 months before the record date.\nRevenue: FY2022 RM 1.7m, FY2023 RM 1.4m, FY2024 RM 1.1m\nRevenue change, FY2022 to FY2024: -33.1%\nRevenue change in the latest year: -20.7%\nProfit after tax: FY2022 RM 45k, FY2023 RM 21k, FY2024 RM 4k\nNet margin (latest): 0.3%\nTotal equity (latest): RM 1.3m\nLiabilities to equity (latest): 0.33x\nCurrent ratio (latest): 1.80\nInterest coverage (latest): 1.35x\nOperating cash flow (latest): RM 16k\nBorrowings (latest): RM 255k; cash (latest): RM 167k\nAudit: FY2022 Audit Firm 1, Unqualified; FY2023 Audit Firm 1, Unqualified; FY2024 Audit Firm 1, Unqualified\nCourt cases: none on record.\n\nRED FLAGS AND NOTES:\n- [MEDIUM] Weak interest cover: 1.35x (source: Financials)\n- [MEDIUM] Revenue down 33.1% from FY2022 to FY2024 (source: Financials)"
+  }
+ ],
+ "text": "**🟡 Check first**\n\n**Red flags**\n- Weak interest cover: 1.35x (MEDIUM)\n- Revenue down 33.1% from FY2022 to FY2024 (MEDIUM)\n\n**Business:** Online retailer of baby products and toys in Kuala Lumpur, incorporated 2007, revenue fell from RM 1.7 m (2022) to RM 1.1 m (2024) – a 33.1% decline, latest margin 0.3%  \n**Ownership:** 5 directors hold 100% of shares (4 shareholders)  \n**Also note:** No court cases on record."
+}

@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-000217",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:30:08",
+ "seconds": 0.78,
+ "usage": {
+  "prompt_tokens": 806,
+  "completion_tokens": 215,
+  "total_tokens": 1021
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🟡 Check first**\n\nFACTS:\nCompany: Teguh Bestari Learning Sdn. Bhd. (SYN-000217)\nIndustry: Education, Selangor. Business: Tadika swasta dan taska di Johor Bahru\nStatus: Active. Incorporated 1991-12-07 (34 years old).\nPeople: 2 directors; 2 shareholders; directors hold 100% of shares.\nFinancial years on record: FY2022, FY2023, FY2024. Latest year ended 2024-12-31, 12 months before the record date.\nRevenue: FY2022 RM 3.0m, FY2023 RM 4.1m, FY2024 RM 5.6m\nRevenue change, FY2022 to FY2024: 88.4%\nRevenue change in the latest year: 36.7%\nProfit after tax: FY2022 RM 138k, FY2023 RM 226k, FY2024 RM 386k\nNet margin (latest): 6.9%\nTotal equity (latest): RM 1.7m\nLiabilities to equity (latest): 2.65x\nCurrent ratio (latest): 0.96\nInterest coverage (latest): 4.48x\nOperating cash flow (latest): RM 524k\nBorrowings (latest): RM 2.7m; cash (latest): RM 709k\nAudit: FY2022 Audit Firm 3, Unqualified; FY2023 Audit Firm 3, Disclaimer of opinion; FY2024 Audit Firm 3, Unqualified\nCourt cases: none on record.\n\nRED FLAGS AND NOTES:\n- [MEDIUM] High liabilities: 2.65x equity (source: Financials)\n- [MEDIUM] Auditor's opinion in FY2023: Disclaimer of opinion (source: Financials)\n- [MEDIUM] Current ratio 0.96: short-term debts exceed short-term assets (source: Financials)"
+  }
+ ],
+ "text": "**🟡 Check first**\n\n**Red flags**\n- High liabilities: 2.65x equity (MEDIUM)\n- Auditor's opinion in FY2023: Disclaimer of opinion (MEDIUM)\n- Current ratio 0.96: short‑term debts exceed short‑term assets (MEDIUM)\n\n**Business:** Private kindergarten and childcare centre in Johor Bahru, operating since 1991; revenue grew from RM 3.0 m (2022) to RM 5.6 m (2024), up 88.4% with a 36.7% increase in the latest year.  \n**Ownership:** 2 directors who together hold 100% of the shares.  \n**Also note:** None."
+}

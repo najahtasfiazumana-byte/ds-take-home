@@ -1,0 +1,411 @@
+{
+ "version": "v2",
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "companies": 50,
+ "new_calls": 47,
+ "total_tokens": 49349,
+ "seconds": 499.1,
+ "per_company": [
+  {
+   "registrationNumber": "SYN-000029",
+   "prompt_tokens": 768,
+   "completion_tokens": 189,
+   "total_tokens": 957,
+   "cached": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000067",
+   "prompt_tokens": 858,
+   "completion_tokens": 191,
+   "total_tokens": 1049,
+   "cached": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000148",
+   "prompt_tokens": 834,
+   "completion_tokens": 187,
+   "total_tokens": 1021,
+   "cached": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000165",
+   "prompt_tokens": 847,
+   "completion_tokens": 175,
+   "total_tokens": 1022,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000217",
+   "prompt_tokens": 806,
+   "completion_tokens": 215,
+   "total_tokens": 1021,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000267",
+   "prompt_tokens": 859,
+   "completion_tokens": 213,
+   "total_tokens": 1072,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000282",
+   "prompt_tokens": 770,
+   "completion_tokens": 137,
+   "total_tokens": 907,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000286",
+   "prompt_tokens": 875,
+   "completion_tokens": 168,
+   "total_tokens": 1043,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000302",
+   "prompt_tokens": 505,
+   "completion_tokens": 127,
+   "total_tokens": 632,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000333",
+   "prompt_tokens": 570,
+   "completion_tokens": 107,
+   "total_tokens": 677,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000381",
+   "prompt_tokens": 790,
+   "completion_tokens": 166,
+   "total_tokens": 956,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000397",
+   "prompt_tokens": 814,
+   "completion_tokens": 148,
+   "total_tokens": 962,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000451",
+   "prompt_tokens": 981,
+   "completion_tokens": 183,
+   "total_tokens": 1164,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000476",
+   "prompt_tokens": 820,
+   "completion_tokens": 179,
+   "total_tokens": 999,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000510",
+   "prompt_tokens": 766,
+   "completion_tokens": 167,
+   "total_tokens": 933,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000511",
+   "prompt_tokens": 776,
+   "completion_tokens": 148,
+   "total_tokens": 924,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000545",
+   "prompt_tokens": 1031,
+   "completion_tokens": 290,
+   "total_tokens": 1321,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000546",
+   "prompt_tokens": 802,
+   "completion_tokens": 217,
+   "total_tokens": 1019,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000640",
+   "prompt_tokens": 848,
+   "completion_tokens": 159,
+   "total_tokens": 1007,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000657",
+   "prompt_tokens": 813,
+   "completion_tokens": 168,
+   "total_tokens": 981,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000674",
+   "prompt_tokens": 826,
+   "completion_tokens": 150,
+   "total_tokens": 976,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000677",
+   "prompt_tokens": 820,
+   "completion_tokens": 150,
+   "total_tokens": 970,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000783",
+   "prompt_tokens": 830,
+   "completion_tokens": 191,
+   "total_tokens": 1021,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000785",
+   "prompt_tokens": 877,
+   "completion_tokens": 274,
+   "total_tokens": 1151,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000802",
+   "prompt_tokens": 753,
+   "completion_tokens": 145,
+   "total_tokens": 898,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-000923",
+   "prompt_tokens": 787,
+   "completion_tokens": 184,
+   "total_tokens": 971,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001070",
+   "prompt_tokens": 827,
+   "completion_tokens": 220,
+   "total_tokens": 1047,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001085",
+   "prompt_tokens": 775,
+   "completion_tokens": 157,
+   "total_tokens": 932,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001102",
+   "prompt_tokens": 752,
+   "completion_tokens": 168,
+   "total_tokens": 920,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001158",
+   "prompt_tokens": 754,
+   "completion_tokens": 217,
+   "total_tokens": 971,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001199",
+   "prompt_tokens": 878,
+   "completion_tokens": 297,
+   "total_tokens": 1175,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001203",
+   "prompt_tokens": 617,
+   "completion_tokens": 104,
+   "total_tokens": 721,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001212",
+   "prompt_tokens": 1044,
+   "completion_tokens": 200,
+   "total_tokens": 1244,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001253",
+   "prompt_tokens": 718,
+   "completion_tokens": 112,
+   "total_tokens": 830,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001294",
+   "prompt_tokens": 743,
+   "completion_tokens": 227,
+   "total_tokens": 970,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001298",
+   "prompt_tokens": 792,
+   "completion_tokens": 216,
+   "total_tokens": 1008,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001355",
+   "prompt_tokens": 766,
+   "completion_tokens": 159,
+   "total_tokens": 925,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001389",
+   "prompt_tokens": 970,
+   "completion_tokens": 213,
+   "total_tokens": 1183,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001455",
+   "prompt_tokens": 795,
+   "completion_tokens": 167,
+   "total_tokens": 962,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001457",
+   "prompt_tokens": 824,
+   "completion_tokens": 214,
+   "total_tokens": 1038,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001472",
+   "prompt_tokens": 768,
+   "completion_tokens": 178,
+   "total_tokens": 946,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001529",
+   "prompt_tokens": 788,
+   "completion_tokens": 205,
+   "total_tokens": 993,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001560",
+   "prompt_tokens": 744,
+   "completion_tokens": 244,
+   "total_tokens": 988,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001569",
+   "prompt_tokens": 758,
+   "completion_tokens": 161,
+   "total_tokens": 919,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001618",
+   "prompt_tokens": 912,
+   "completion_tokens": 205,
+   "total_tokens": 1117,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001645",
+   "prompt_tokens": 741,
+   "completion_tokens": 171,
+   "total_tokens": 912,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001829",
+   "prompt_tokens": 884,
+   "completion_tokens": 149,
+   "total_tokens": 1033,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001894",
+   "prompt_tokens": 843,
+   "completion_tokens": 191,
+   "total_tokens": 1034,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001969",
+   "prompt_tokens": 762,
+   "completion_tokens": 162,
+   "total_tokens": 924,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "registrationNumber": "SYN-001970",
+   "prompt_tokens": 778,
+   "completion_tokens": 125,
+   "total_tokens": 903,
+   "cached": false,
+   "model": "openai/gpt-oss-120b"
+  }
+ ]
+}

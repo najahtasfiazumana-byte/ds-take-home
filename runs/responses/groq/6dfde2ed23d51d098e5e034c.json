@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v1:SYN-000302",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:04:14",
+ "seconds": 2.02,
+ "usage": {
+  "prompt_tokens": 362,
+  "completion_tokens": 719,
+  "total_tokens": 1081
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You summarise company records for a team that vets companies before picking them as suppliers or project partners.\nWrite a short summary in Markdown that helps them decide whether the company is worth a closer look.\nStart with one line giving an overall rating: 🔴 Red, 🟡 Amber or 🟢 Green."
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\n{\"registrationNumber\":\"SYN-000302\",\"profile\":{\"companyName\":\"Global Pacific Perunding Sdn. Bhd.\",\"status\":\"Active\",\"companyType\":\"Private limited company\",\"incorporationDate\":\"2014-01-15\",\"industry\":\"Professional Services\",\"state\":\"Perak\",\"natureOfBusiness\":\"Management consulting for SMEs\",\"shareCapital\":500000,\"formerNames\":[]},\"relationships\":{\"directors\":[{\"name\":\"Director 1\",\"designation\":\"Managing Director\",\"appointedOn\":\"2021-04-15\"},{\"name\":\"Director 2\",\"designation\":\"Director\",\"appointedOn\":\"2024-05-01\"},{\"name\":\"Director 3\",\"designation\":\"Executive Director\",\"appointedOn\":\"2018-03-25\"}],\"shareholders\":[{\"type\":\"individual\",\"name\":\"Director 1\",\"percentage\":11.54},{\"type\":\"individual\",\"name\":\"Director 3\",\"percentage\":29.76},{\"type\":\"individual\",\"name\":\"Director 2\",\"percentage\":58.7}]},\"financials\":{\"years\":[]},\"litigation\":{\"cases\":[]}}"
+  }
+ ],
+ "text": "**Overall Rating:** 🟡 **Amber**\n\n---\n\n### Quick Facts\n| Item | Details |\n|------|---------|\n| **Company Name** | Global Pacific Perunding Sdn. Bhd. |\n| **Registration No.** | SYN-000302 |\n| **Incorporation Date** | 15 Jan 2014 |\n| **Status** | Active |\n| **Company Type** | Private limited company |\n| **Industry** | Professional Services – Management consulting for SMEs |\n| **Location** | Perak, Malaysia |\n| **Share Capital** | RM 500,000 |\n| **Former Names** | – |\n\n### Ownership & Control\n- **Shareholder concentration:** 3 individual shareholders (the three directors) own **100 %** of the equity.  \n  - Director 2 – 58.7 % (majority shareholder)  \n  - Director 3 – 29.8 %  \n  - Director 1 – 11.5 %\n- **Implication:** Decision‑making is tightly held; any change in a single director’s status could materially affect control.\n\n### Board Composition\n| Director | Role | Appointed |\n|----------|------|-----------|\n| Director 1 | Managing Director | 15 Apr 2021 |\n| Director 2 | Director | 1 May 2024 |\n| Director 3 | Executive Director | 25 Mar 2018 |\n\n- Recent addition (Director 2) suggests possible strategic shift or expansion.\n\n### Financial Information\n- **No financial statements** submitted for any year up to 31 Dec 2025.  \n- Absence of audited accounts makes it impossible to assess profitability, cash flow, or solvency.\n\n### Litigation & Compliance\n- **No recorded court cases** or regulatory actions.  \n- No obvious compliance red flags, but lack of public filings may indicate limited disclosure.\n\n### Risks & Considerations\n| Risk | Why it matters | Mitigation |\n|------|----------------|------------|\n| **No financial data** | Cannot verify financial health, creditworthiness, or capacity to deliver projects. | Request recent audited financial statements and bank references. |\n| **High shareholder concentration** | Control rests with a single individual (Director 2). Any personal or business issue could affect the company. | Assess the stability and reputation of the majority shareholder; consider a shareholder agreement or guarantee. |\n| **Limited operating history disclosed** | Only basic profile; no evidence of past projects, client list, or performance metrics. | Ask for case studies, client testimonials, and evidence of SME consulting engagements. |\n| **Recent director appointment** | New director (2024) may indicate restructuring; could be positive or a sign of instability. | Clarify the strategic rationale behind the appointment. |\n\n### Recommendation\n- **Proceed to a deeper due‑diligence stage** before committing to any contract or partnership.  \n- Prioritize obtaining:\n  1. Audited financial statements for the last 3 years.  \n  2. Details of key client engagements and references.  \n  3. Confirmation of tax compliance and any undisclosed liabilities.  \n\nIf the company can provide solid financials and demonstrable project experience, the **amber** rating can be upgraded to **green**. Otherwise, consider alternative suppliers with more transparent records."
+}

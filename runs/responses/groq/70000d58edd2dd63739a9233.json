@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-001212",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:35:17",
+ "seconds": 0.81,
+ "usage": {
+  "prompt_tokens": 1044,
+  "completion_tokens": 200,
+  "total_tokens": 1244
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🔴 High risk**\n\nFACTS:\nCompany: Sinar Sinar Pelancongan Sdn. Bhd. (SYN-001212)\nIndustry: Hospitality, Kuala Lumpur. Business: Hotel butik di Kuching\nStatus: Winding up. Incorporated 1998-01-17 (27 years old).\nPeople: 3 directors; 3 shareholders; directors hold 100% of shares.\nFinancial years on record: FY2022, FY2023, FY2024. Latest year ended 2024-09-30, 15 months before the record date.\nRevenue: FY2022 RM 7.0m, FY2023 RM 5.8m, FY2024 RM 4.5m\nRevenue change, FY2022 to FY2024: -35.3%\nRevenue change in the latest year: -21.8%\nProfit after tax: FY2022 RM 405k, FY2023 RM 153k, FY2024 RM 39k\nNet margin (latest): 0.9%\nTotal equity (latest): RM 7.9m\nLiabilities to equity (latest): 0.15x\nCurrent ratio (latest): 2.75\nInterest coverage (latest): 1.93x\nOperating cash flow (latest): RM 109k\nBorrowings (latest): RM 996k; cash (latest): RM 556k\nAudit: FY2022 Audit Firm 8, Unqualified; FY2023 Audit Firm 8, Unqualified; FY2024 Audit Firm 8, Unqualified\nCourt cases AGAINST the company (defendant): 7; 2 pending, RM 479k claimed; 1 judgments entered against it, RM 243k claimed. Types: Employment claim x2, Tenancy dispute x1, Construction dispute x2, Winding-up petition x2\nWinding-up petition against the company: filed 2021-03-28, Judgment entered, RM 9.5m\nWinding-up petition against the company: filed 2022-07-08, Judgment entered, RM 301k\nCourt cases BY the company (plaintiff): 1, 0 pending. Types: Debt recovery x1\n\nRED FLAGS AND NOTES:\n- [HIGH] Company status is 'Winding up' (source: Overview)\n- [HIGH] Judgment entered on winding-up petitions against the company (filed 2021-03-28, RM 9.5m; filed 2022-07-08, RM 301k) (source: Litigation)\n- [MEDIUM] Revenue down 35.3% from FY2022 to FY2024 (source: Financials)\n- [MEDIUM] 2 pending case(s) against the company, RM 479k claimed (source: Litigation)\n- [MEDIUM] 1 court judgment(s) entered against the company, RM 243k claimed (source: Litigation)\n- [NOTE] Company is the plaintiff in 1 case(s) (it is suing others, e.g. to recover debts). Not a risk by itself. (source: Litigation)"
+  }
+ ],
+ "text": "**🔴 High risk**\n\n**Red flags**\n- Company status is ‘Winding up’\n- Judgment entered on winding‑up petitions against the company (filed 2021‑03‑28, RM 9.5m; filed 2022‑07‑08, RM 301k)\n- Revenue down 35.3% from FY2022 to FY2024\n- 2 pending case(s) against the company, RM 479k claimed\n- 1 court judgment(s) entered against the company, RM 243k claimed\n\n**Business:** Boutique hotel in Kuching, Malaysia; incorporated 1998, latest revenue RM 4.5m with a declining trend.  \n**Ownership:** 3 directors who own 100% of the shares; 3 shareholders.  \n**Also note:** The company is plaintiff in one debt‑recovery case (not a risk)."
+}

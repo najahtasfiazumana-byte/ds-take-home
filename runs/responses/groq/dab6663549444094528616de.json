@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-000783",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:33:14",
+ "seconds": 0.72,
+ "usage": {
+  "prompt_tokens": 830,
+  "completion_tokens": 191,
+  "total_tokens": 1021
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🟡 Check first**\n\nFACTS:\nCompany: Seri Everbright Klinik Sdn. Bhd. (SYN-000783)\nIndustry: Healthcare, Kedah. Business: Perkhidmatan jagaan warga emas di rumah\nStatus: Active. Incorporated 1995-12-03 (30 years old).\nPeople: 2 directors; 1 shareholders; directors hold 100% of shares.\nFinancial years on record: FY2022, FY2023, FY2024. Latest year ended 2024-12-31, 12 months before the record date.\nRevenue: FY2022 RM 43.9m, FY2023 RM 48.3m, FY2024 RM 58.0m\nRevenue change, FY2022 to FY2024: 32.0%\nRevenue change in the latest year: 20.2%\nProfit after tax: FY2022 -RM 5.4m, FY2023 -RM 1.5m, FY2024 RM 3.9m\nNet margin (latest): 6.6%\nTotal equity (latest): RM 39.5m\nLiabilities to equity (latest): 0.75x\nCurrent ratio (latest): 1.54\nInterest coverage (latest): 12.81x\nOperating cash flow (latest): RM 6.1m\nBorrowings (latest): RM 7.8m; cash (latest): RM 5.6m\nAudit: FY2022 Audit Firm 8, Unqualified; FY2023 Audit Firm 8, Unqualified; FY2024 Audit Firm 8, Unqualified\nCourt cases BY the company (plaintiff): 1, 0 pending. Types: Debt recovery x1\n\nRED FLAGS AND NOTES:\n- [MEDIUM] Back in profit in FY2024, after losses in FY2022, FY2023 (source: Financials)\n- [NOTE] Company is the plaintiff in 1 case(s) (it is suing others, e.g. to recover debts). Not a risk by itself. (source: Litigation)"
+  }
+ ],
+ "text": "**🟡 Check first**\n\n**Red flags**\n- Medium: Back in profit in FY2024 after losses in FY2022 and FY2023 (source: Financials)\n\n**Business:** Provides elderly home‑care services in Kedah; incorporated 1995; revenue grew from RM 43.9 m (2022) to RM 58.0 m (2024), a 32 % increase, with a 20.2 % rise in the latest year.  \n**Ownership:** 2 directors own 100 % of the shares; 1 shareholder.  \n**Also note:** Company is the plaintiff in one debt‑recovery case (not a risk)."
+}

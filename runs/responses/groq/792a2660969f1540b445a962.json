@@ -1,0 +1,25 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "tag": "v2:SYN-000302",
+ "temperature": 0.0,
+ "sample": 0,
+ "created": "2026-11-27T10:30:11",
+ "seconds": 0.58,
+ "usage": {
+  "prompt_tokens": 505,
+  "completion_tokens": 127,
+  "total_tokens": 632
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "You write the first thing a supplier-vetting analyst reads about a company. They have about 30 seconds.\nThey must decide: is this company worth a closer look, and what should they check first?\n\nYou get FACTS and RED FLAGS that code computed from the official record. They are correct. Your only job is to write them up clearly.\n\nRules:\n1. Use only the facts given. Never calculate new numbers. Copy numbers exactly as written (e.g. \"RM 13.0m\", \"21 months\").\n2. The first line must be exactly the RATING line you are given.\n3. Mention every HIGH and MEDIUM flag, worst first. Do not add risks that are not in the list.\n4. Being the plaintiff (the company suing others) is not a risk by itself. Never present it as one.\n5. If information is missing or old (no accounts, missing years, old accounts), say so plainly.\n6. Neutral, plain English. Do not tell the analyst what to decide.\n7. At most 150 words.\n\nFormat (Markdown):\n<the RATING line>\n\n**Red flags**\n- <one bullet per HIGH/MEDIUM flag, worst first, or \"- None found\">\n\n**Business:** <one line: what it does, where, since when, latest revenue and its trend>\n**Ownership:** <one line: who owns and runs it>\n**Also note:** <one line with the NOTES, only if there are any>"
+  },
+  {
+   "role": "user",
+   "content": "The record is as of 31 December 2025.\n\nRATING line: **🔴 High risk**\n\nFACTS:\nCompany: Global Pacific Perunding Sdn. Bhd. (SYN-000302)\nIndustry: Professional Services, Perak. Business: Management consulting for SMEs\nStatus: Active. Incorporated 2014-01-15 (11 years old).\nPeople: 3 directors; 3 shareholders; directors hold 100% of shares.\nFinancials: NO financial statements on record.\nCourt cases: none on record.\n\nRED FLAGS AND NOTES:\n- [HIGH] No financial statements on record (source: Financials)"
+  }
+ ],
+ "text": "**🔴 High risk**\n\n**Red flags**\n- No financial statements on record (source: Financials)\n\n**Business:** Management consulting for SMEs in Perak; incorporated 15 Jan 2014 (11 years old); revenue data unavailable.  \n**Ownership:** 3 directors who also hold 100 % of the shares.  \n**Also note:** None."
+}

@@ -5,7 +5,9 @@ description = "Build, experiment with and evaluate a system that summarises comp
 requires-python = ">=3.14,<3.15"
 dependencies = [
   "fastapi",
+  "openai>=3.60.0",
   "pydantic",
+  "python-dotenv>=1.2.4",
   "uvicorn",
 ]
 
@@ -15,13 +17,14 @@ package = false
 [dependency-groups]
 dev = [
     "pyrefly>=1.4.1",
+    "pytest>=9.2.0",
     "ruff>=0.17.5",
 ]
 
 [tool.ruff]
 line-length = 128
 target-version = "py314"
-include = ["app/**/*.py"]
+include = ["app/**/*.py", "summariser/**/*.py", "tests/**/*.py"]
 
 [tool.ruff.lint]
 select = [
@@ -43,7 +46,14 @@ select = [
 ]
 ignore = ["TRY003"]  # long messages in exceptions are fine
 
+[tool.ruff.lint.per-file-ignores]
+"summariser/**" = ["RUF001", "RUF003", "PERF401", "E501"]  # emoji/dashes are on purpose; prompts are long lines
+"tests/**" = ["S101", "RUF001"]  # pytest uses assert; look-alike characters are the point of one test
+
 [tool.pyrefly]
 preset = "strict"
 project-includes = ["app"]
 python-version = "3.14"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
